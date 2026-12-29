@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RetroWebXp</title>
+  <meta name="description" content="Proyecto personal y repositorio de programas.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script src="chat-comments.js" defer></script>
+  <script src="extras.js" defer></script>
+  <noscript><style>#splash { display: none; }</style></noscript>
+</head>
+<body class="theme-aero">
+
+  <!-- PANTALLA DE ENTRADA -->
+  <div id="splash" class="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title">
+    <div class="player">
+      <div class="player-bar">
+        <span id="splash-title">♫ Reproductor RetroWebXp</span>
+        <span class="player-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span>
+      </div>
+      <div class="player-menu" aria-hidden="true"><span>Archivo</span><span>Ver</span><span>Reproducir</span><span>Ayuda</span></div>
+      <div class="player-screen">
+        <!-- ===== TU FOTO O VIDEO: deja UNA sola de las dos opciones ===== -->
+        <!-- OPCIÓN A (foto o GIF): cambia el nombre del archivo -->
+        <video src="entrada.mp4" autoplay loop muted playsinline></video>
+        <!-- OPCIÓN B (video): borra la <img> de arriba y quita las marcas de comentario de esta línea
+        <video src="entrada.mp4" autoplay loop muted playsinline></video>
+        -->
+      </div>
+      <div class="player-controls" aria-hidden="true">
+        <div class="player-seek"><span></span></div>
+        <div class="player-row"><b class="play">❚❚</b><b>■</b><b>⏮</b><b>⏭</b><b>🔊</b><span class="player-vol"></span></div>
+      </div>
+    </div>
+    <button type="button" id="btn-entrar" class="btn btn-entrar">Entrar</button>
+  </div>
+
+  <!-- NOTA DE NOVEDADES (edita la lista) -->
+  <details id="novedades" class="postit">
+    <summary>📌 Novedades</summary>
+    <ul>
+      <li><strong>28/12/2026</strong> Nuevo diseño y pantalla de entrada, ademas de agregar el primer programa en version BETA.</li>
+      <li><strong>Pronto</strong> Más programas y decoraciones ademas de mejores Ideas.</li>
+    </ul>
+  </details>
+
+  <!-- Decoración de fondo -->
+  <div class="wallpaper" aria-hidden="true">
+    <span class="bubble bubble-lg"></span>
+    <span class="bubble bubble-md"></span>
+    <span class="bubble bubble-sm"></span>
+    <span class="sparkle">✦</span>
+    <span class="sparkle">✧</span>
+    <span class="weird-eye">👁</span>
+    <p class="weird-text">¿ya habías estado aquí?</p>
+    <p class="weird-text">no cierres la ventana</p>
+    <i class="sticker s1">💿</i><i class="sticker s2">🎵</i><i class="sticker s3">⭐</i>
+    <i class="sticker s4">❓</i><i class="sticker s5">🗑️</i><i class="sticker s6">📱</i>
+    <div class="popup p1"><b>Error <span>×</span></b><p>Demasiada nostalgia.</p><em>Aceptar</em></div>
+    <div class="popup p2"><b>Pregunta <span>×</span></b><p>¿Volver a 2005?</p><em>Sí</em></div>
+  </div>
+
+  <main class="desktop">
+
+    <!-- INICIO -->
+    <section id="sec-inicio" class="view is-active" aria-labelledby="title-inicio">
+      <article class="window">
+        <header class="title-bar">
+          <h1 id="title-inicio" class="title-text">bienvenida.exe</h1>
+          <div class="window-controls" aria-hidden="true">
+            <span class="win-btn">_</span><span class="win-btn">□</span><span class="win-btn win-close">×</span>
+          </div>
+        </header>
+        <div class="window-body glass">
+          <h2 class="hero-title">Bienvenid@ a RetroWebXp</h2>
+          <p>Este es un proyecto personal y también un repositorio de programas. Aquí guardo y comparto herramientas y decoraciones retro para tu computadora y mantener la tematica de los Windows Anteriores.</p>
+          <p>Usa los botones de la barra de abajo para moverte entre ventanas.</p>
+          <p class="weird-note">Te estábamos esperando.</p>
+        </div>
+      </article>
+
+      <!--
+      ===== PLANTILLA: COPIA Y PEGA ESTE BLOQUE PARA AGREGAR UN NUEVO RECUADRO =====
+      Copia desde <article> hasta </article> y pégalo dentro de "inicio-grid".
+      Cambia: TÍTULO, la ruta de la imagen y el TEXTO.
+
+      <article class="window card">
+        <header class="title-bar"><h3 class="title-text">TÍTULO.exe</h3></header>
+        <div class="window-body">
+          <div class="card-foto"><img src="imagenes/mi-foto.jpg" alt="Describe la foto" loading="lazy" onerror="this.remove()"></div>
+          <p>TEXTO del recuadro.</p>
+        </div>
+      </article>
+      ===== FIN DE LA PLANTILLA =====
+      -->
+      <div class="inicio-grid">
+
+        <article class="window card">
+          <header class="title-bar"><h3 class="title-text">programas.exe</h3></header>
+          <div class="window-body">
+            <div class="card-foto"><img src="imagenes/programas.jpg" alt="Programas retro" loading="lazy" onerror="this.remove()"></div>
+            <p>Descarga mis programas desde la pestaña Programas.</p>
+          </div>
+        </article>
+
+        <article class="window card">
+          <header class="title-bar"><h3 class="title-text">recuerdos.bmp</h3></header>
+          <div class="window-body">
+            <div class="card-foto"><img src="imagenes/recuerdos.jpg" alt="Recuerdos de Windows" loading="lazy" onerror="this.remove()"></div>
+            <p>La época dorada de la personalización de Windows.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <section id="comments-section" class="window" aria-labelledby="title-comments">
+        <header class="title-bar">
+          <h2 id="title-comments" class="title-text">libro_de_visitas.txt</h2>
+          <button type="button" id="admin-comments-btn" class="btn btn-admin" aria-pressed="false">Admin</button>
+        </header>
+        <div class="window-body">
+          <form id="comment-form" class="retro-form">
+            <label for="comment-name">Nombre</label>
+            <input type="text" id="comment-name" name="name" class="input" maxlength="30" required>
+            <label for="comment-text">Comentario</label>
+            <textarea id="comment-text" name="message" class="input" rows="4" maxlength="500" required></textarea>
+            <button type="submit" class="btn btn-primary">Publicar comentario</button>
+          </form>
+          <ul id="comments-list" class="message-list" aria-live="polite"></ul>
+        </div>
+      </section>
+    </section>
+
+    <!-- PROGRAMAS -->
+    <section id="sec-programas" class="view" aria-labelledby="title-programas" hidden>
+      <div class="window">
+        <header class="title-bar">
+          <h2 id="title-programas" class="title-text">C:\Mis Programas</h2>
+          <div class="window-controls" aria-hidden="true">
+            <span class="win-btn">_</span><span class="win-btn">□</span><span class="win-btn win-close">×</span>
+          </div>
+        </header>
+        <div class="window-body">
+          <div id="programs-grid" class="programs-grid">
+
+            <article class="program-card glass">
+              <div class="program-icon" aria-hidden="true">💿</div>
+              <h3 class="program-name">DVD_Widgets</h3>
+              <dl class="program-meta">
+                <dt>Versión</dt><dd>1.0.0 </dd>
+                <dt>Peso</dt><dd>50 MB</dd>
+              </dl>
+              <p class="program-desc">¡Un Programa Para Poder Tener Widgets por toda tu pantalla!</p>
+              <a href="#" class="btn btn-download" download>Descargar DVD_Widgets</a>
+            </article>
+
+            <article class="program-card glass">
+              <div class="program-icon" aria-hidden="true">📝</div>
+              <h3 class="program-name">NotaNube</h3>
+              <dl class="program-meta">
+                <dt>Versión</dt><dd>0.8.2</dd>
+                <dt>Peso</dt><dd>4 MB</dd>
+              </dl>
+              <p class="program-desc">Bloc de notas sencillo para apuntar ideas rápidas.</p>
+              <a href="#" class="btn btn-download" download>Descargar NotaNube</a>
+            </article>
+
+            <article class="program-card glass">
+              <div class="program-icon" aria-hidden="true">🗂️</div>
+              <h3 class="program-name">OrdenaTodo</h3>
+              <dl class="program-meta">
+                <dt>Versión</dt><dd>2.1.0</dd>
+                <dt>Peso</dt><dd>7 MB</dd>
+              </dl>
+              <p class="program-desc">Organiza tus archivos en carpetas según su tipo.</p>
+              <a href="#" class="btn btn-download" download>Descargar OrdenaTodo</a>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREADOR Y CONTACTO -->
+    <section id="sec-creador" class="view" aria-labelledby="title-creador" hidden>
+      <article class="window">
+        <header class="title-bar">
+          <h2 id="title-creador" class="title-text">Propiedades del creador</h2>
+          <div class="window-controls" aria-hidden="true">
+            <span class="win-btn">_</span><span class="win-btn">□</span><span class="win-btn win-close">×</span>
+          </div>
+        </header>
+        <div class="window-body creator-layout">
+          <figure class="avatar-frame">
+            <!-- data-burbuja = mini foto de las burbujas del Creador 1 -->
+            <button type="button" class="pet" data-burbuja="burbuja1.png" aria-label="Acariciar la foto del creador 1">
+              <img src="avatar.jpeg" alt="Avatar de Gallard2s" class="avatar" width="160" height="160">
+            </button>
+            <figcaption>Gallard2s</figcaption>
+          </figure>
+          <div class="creator-info">
+            <h3>Sobre mí</h3>
+            <p class="creator-bio">Hooolaaaa, soy Gallard2s, un joven venezolano Creador de RetroWebXp, un chamo con ganas de aprender y crear nuevos proyectos e ideas. El objetivo de la página es poder revivir algunos elementos que antes se usaban en Windows XP o Windows posteriores en la época dorada de la personalización de Windows. Mi objetivo es almacenar y poder hacer que la gente descargue y disfrute los programas, todos publicados en este repositorio, los cuales son completamente hechos por mí con ayuda de la IA, así que es completamente segura su descarga y uso en las computadoras. En el correo proporcionado abajo estoy dispuesto a escuchar y leer sus aportes e ideas para hacer crecer tanto la página como los programas :DD</p>
+            <p>Correo: <a href="mailto:retrowebxp@gmail.com" class="link">retrowebxp@gmail.com</a></p>
+            <nav class="social-links" aria-label="Redes sociales">
+  <a href="https://www.tiktok.com/@sgallard2s" class="btn btn-social btn-tiktok" target="_blank" rel="noopener noreferrer">TikTok</a>
+  <a href="https://www.youtube.com/@GalloGamingTech" class="btn btn-social btn-youtube" target="_blank" rel="noopener noreferrer">YouTube</a>
+  <a href="https://www.twitch.tv/losinsanoxx" class="btn btn-social btn-twitch" target="_blank" rel="noopener noreferrer">Twitch</a>
+</nav>   
+          </div>
+        </div>
+        
+      </article>
+
+      <!-- CREADOR 2 -->
+      <article class="window" aria-labelledby="title-creador2">
+        <header class="title-bar">
+          <h2 id="title-creador2" class="title-text">Propiedades de la Colaboradora</h2>
+          <div class="window-controls" aria-hidden="true">
+            <span class="win-btn">_</span><span class="win-btn">□</span><span class="win-btn win-close">×</span>
+          </div>
+        </header>
+        <div class="window-body creator-layout">
+          <figure class="avatar-frame">
+            <!-- data-burbuja = mini foto de las burbujas del Creador 2 -->
+            <button type="button" class="pet" data-burbuja="burbuja2.jpeg" aria-label="Acariciar la foto del creador 2">
+              <img src="avatar2.jpeg" alt="Avatar del creador 2" class="avatar" width="160" height="160">
+            </button>
+            <figcaption>Euuu</figcaption>
+          </figure>
+          <div class="creator-info">
+            <h3>Sobre mí</h3>
+            <p class="creator-bio">Holiiiii, Soy Euuu, una chica Venezolana fanatica de la Musica de Britney Spears, Lady Gaga, y las peliculas, Colaboradora activa de algunas ideas de la pagina de RetroWebXp y fanatica de esta tematica de personalización Retro :D</p>
+            <nav class="social-links" aria-label="Redes del creador 2">
+              <!-- Cambia @usuario por su cuenta -->
+              <a href="https://www.tiktok.com/@eura4x.p" class="btn btn-social btn-tiktok" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </nav>
+          </div>
+        </div>
+      </article>
+
+      <div class="window"><div class="window-body"><footer class="copyright">
+          <h3>Copyright</h3>
+          <p>© 2026 Gallard2s (RetroWebXp). Todos los derechos reservados. Las marcas de terceros pertenecen a sus respectivos dueños.</p>
+        </footer></div></div>
+    </section>
+
+  </main>
+
+  <div id="capa-burbujas" aria-hidden="true"></div>
+
+  <!-- CHAT FLOTANTE -->
+  <button type="button" id="chat-bubble" class="chat-bubble" aria-controls="chat-window" aria-expanded="false">Chat</button>
+
+  <aside id="chat-window" class="window chat-window" aria-labelledby="title-chat" hidden>
+    <header class="title-bar">
+      <h2 id="title-chat" class="title-text">Chat</h2>
+      <button type="button" id="admin-chat-btn" class="btn btn-admin" aria-pressed="false">Admin</button>
+    </header>
+    <div class="window-body">
+      <ul id="chat-messages" class="message-list chat-messages" aria-live="polite"></ul>
+      <form id="chat-form" class="chat-form">
+        <label for="chat-input" class="sr-only">Mensaje</label>
+        <input type="text" id="chat-input" name="message" class="input" maxlength="200" autocomplete="off" placeholder="Escribe un mensaje" required>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- BARRA DE TAREAS -->
+  <footer id="taskbar" class="taskbar">
+    <nav class="taskbar-nav" aria-label="Navegación principal">
+      <button type="button" id="nav-inicio" class="btn-start is-active" data-target="sec-inicio">Inicio</button>
+      <button type="button" id="nav-programas" class="task-btn" data-target="sec-programas">Programas</button>
+      <button type="button" id="nav-creador" class="task-btn" data-target="sec-creador">Creador</button>
+    </nav>
+    <div class="system-tray">
+      <time id="clock" class="clock">00:00</time>
+    </div>
+  </footer>
+
+</body>
+</html>
