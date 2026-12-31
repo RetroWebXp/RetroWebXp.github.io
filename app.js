@@ -10,7 +10,7 @@ const PROGRAMS = [
     version: "1.0.0",
     size: "50 MB",
     description: "¡Un Programa Para Poder Tener Widgets por toda tu pantalla!",
-    url: "descargas/DVD_Widgets.zip",
+    url: "https://github.com/RetroWebXp/RetroWebXp.github.io/releases/download/DVD_Widgets/DVD_Widgets.zip",
   },
   {
     icon: "📝",
