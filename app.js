@@ -32,14 +32,14 @@ const PROGRAMS = [
 
 /* ===== ANDROID: app oficial (destacada). Pega en url el enlace del .apk ===== */
 const APP_OFICIAL = {
-  icon: "📱", name: "RetroWebXp App", version: "1.0.0", size: "Por definir",
-  description: "La app oficial de RetroWebXp para tu Android.",
-  url: "",
+  icon: "📱", name: "RetroWebXp App", version: "1.0.0", size: "5MB",
+  description: "La app oficial de RetroWebXp para telefono, para que disfruten del contenido con un solo click :D.",
+  url: "https://github.com/RetroWebXp/RetroWebXp.github.io/releases/download/RetroWebXpApp/RetroWebXp.apk",
 };
 
 /* ===== ANDROID: otras apps (copia un bloque para añadir más) ===== */
 const ANDROID_APPS = [
-  { icon: "🎵", name: "App de ejemplo 1", version: "1.0.0", size: "Por definir", description: "Describe aquí tu app.", url: "" },
+  { icon: "📲", name: "DVD_Widgets_App", version: "1.0", size: "5MB", description: "Una app para tener widgets interactivos por todo tu telefono Android :DD", url: "https://github.com/RetroWebXp/RetroWebXp.github.io/releases/download/DVD_Widgets_App/DVD_Widgets.apk" },
   { icon: "🎮", name: "App de ejemplo 2", version: "1.0.0", size: "Por definir", description: "Describe aquí tu app.", url: "" },
 ];
 
