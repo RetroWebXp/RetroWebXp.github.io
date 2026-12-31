@@ -199,26 +199,3 @@
   botonesAdmin.forEach((boton) => boton.addEventListener("click", cambiarAdmin));
 })();
 
-/* =====================================================
-   PASAR A FIREBASE REALTIME DATABASE (chat global)
-   1. En console.firebase.google.com crea un proyecto (plan Spark,
-      gratis: 100 conexiones simultáneas, 1 GB guardado y unos
-      10 GB de descarga al mes), activa Realtime Database y registra
-      una app web para obtener tu firebaseConfig.
-   2. En index.html carga este archivo con type="module" e importa
-      el SDK con las líneas que te da la consola.
-   3. Sustituye cargar() por onValue(ref(db, "chat"), ...),
-      guardar al enviar por push(ref(db, "chat"), mensaje) y
-      eliminar por remove(ref(db, "chat/" + id)). Igual en "comentarios".
-   4. SEGURIDAD: no uses "Adminy2k" como protección. Crea tu usuario
-      en Authentication y permite borrar solo a tu UID, con reglas así:
-      { "rules": {
-          "chat": { ".read": true, "$id": {
-            ".write": "(!data.exists() && newData.exists()) || auth.uid === 'TU_UID'",
-            ".validate": "newData.child('texto').isString() && newData.child('texto').val().length <= 500"
-          } },
-          "comentarios": { ...las mismas reglas... }
-      } }
-      El filtro de palabras se puede saltar desde la consola del
-      navegador, así que modera también como administrador.
-   ===================================================== */
