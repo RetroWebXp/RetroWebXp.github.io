@@ -530,3 +530,18 @@ body.con-splash { overflow: hidden; }
   object-fit: contain;
   display: block;
 }
+
+/* ---------- Sección Android ---------- */
+.destacada { box-shadow: var(--relieve), 0 0 0 4px #ffe66b, var(--sombra); }
+.destacada .program-card { align-items: center; text-align: center; padding: 1.5rem; }
+.destacada .program-icon { font-size: 5rem; }
+.destacada .program-name { font-size: 1.8rem; }
+.destacada .btn-download { width: min(100%, 22rem); font-size: 1.1rem; color: #fff !important; text-shadow: 1px 1px 2px #000; background: linear-gradient(#72d36a, #3a9b35 30%, #2f842b); }
+
+/* Cuatro botones en la barra de tareas en móviles */
+@media (max-width: 37.5rem) {
+  .taskbar-nav { gap: .15rem; }
+  .taskbar .task-btn { font-size: .72rem; padding-inline: .15rem; }
+  .taskbar .btn-start { padding-inline: .4rem .6rem; font-size: .85rem; }
+  .btn-start::before { margin-right: .2rem; }
+}

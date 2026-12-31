@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RetroWebXp</title>
-  <link rel="icon" type="favicon.png" sizes="32x32" href="favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
   <meta name="description" content="Proyecto personal y repositorio de programas.">
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="app.js?v=2" defer></script>
   <script src="chat-comments.js" defer></script>
   <script src="extras.js" defer></script>
   <noscript><style>#splash { display: none; }</style></noscript>
@@ -186,6 +186,26 @@
       </div>
     </section>
 
+    <!-- ANDROID (las apps se editan en app.js) -->
+    <section id="sec-android" class="view" aria-labelledby="title-android" hidden>
+      <div class="window destacada">
+        <header class="title-bar">
+          <h2 id="title-android" class="title-text">★ App_Oficial.apk</h2>
+          <div class="window-controls" aria-hidden="true"><span class="win-btn">_</span><span class="win-btn">□</span><span class="win-btn win-close">×</span></div>
+        </header>
+        <div id="android-destacada" class="window-body glass"></div>
+      </div>
+      <div class="window">
+        <header class="title-bar">
+          <h2 class="title-text">C:\Apps Android</h2>
+          <div class="window-controls" aria-hidden="true"><span class="win-btn">_</span><span class="win-btn">□</span><span class="win-btn win-close">×</span></div>
+        </header>
+        <div class="window-body">
+          <div id="android-grid" class="programs-grid"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- CREADOR Y CONTACTO -->
     <section id="sec-creador" class="view" aria-labelledby="title-creador" hidden>
       <article class="window">
@@ -276,6 +296,7 @@
     <nav class="taskbar-nav" aria-label="Navegación principal">
       <button type="button" id="nav-inicio" class="btn-start is-active" data-target="sec-inicio">Inicio</button>
       <button type="button" id="nav-programas" class="task-btn" data-target="sec-programas">Programas</button>
+      <button type="button" id="nav-android" class="task-btn" data-target="sec-android">Android</button>
       <button type="button" id="nav-creador" class="task-btn" data-target="sec-creador">Creador</button>
     </nav>
     <div class="system-tray">

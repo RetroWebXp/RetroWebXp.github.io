@@ -30,6 +30,19 @@ const PROGRAMS = [
   },
 ];
 
+/* ===== ANDROID: app oficial (destacada). Pega en url el enlace del .apk ===== */
+const APP_OFICIAL = {
+  icon: "📱", name: "RetroWebXp App", version: "1.0.0", size: "Por definir",
+  description: "La app oficial de RetroWebXp para tu Android.",
+  url: "",
+};
+
+/* ===== ANDROID: otras apps (copia un bloque para añadir más) ===== */
+const ANDROID_APPS = [
+  { icon: "🎵", name: "App de ejemplo 1", version: "1.0.0", size: "Por definir", description: "Describe aquí tu app.", url: "" },
+  { icon: "🎮", name: "App de ejemplo 2", version: "1.0.0", size: "Por definir", description: "Describe aquí tu app.", url: "" },
+];
+
 /* true = 1:25 p. m.  |  false = 13:25 */
 const RELOJ_12H = true;
 
@@ -46,7 +59,7 @@ const RELOJ_12H = true;
   }
 
   /* ---------- 1. Navegación entre secciones ---------- */
-  const botonesNav = ["#nav-inicio", "#nav-programas", "#nav-creador"]
+  const botonesNav = ["#nav-inicio", "#nav-programas", "#nav-android", "#nav-creador"]
     .map($)
     .filter(Boolean);
 
@@ -128,6 +141,9 @@ const RELOJ_12H = true;
 
   const rejilla = $("#programs-grid");
   if (rejilla) rejilla.replaceChildren(...PROGRAMS.map(crearTarjeta));
+
+  $("#android-destacada")?.replaceChildren(crearTarjeta(APP_OFICIAL));
+  $("#android-grid")?.replaceChildren(...ANDROID_APPS.map(crearTarjeta));
 
   /* ---------- 4. Ventana de chat ---------- */
   const burbuja = $("#chat-bubble");
